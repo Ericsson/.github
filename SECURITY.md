@@ -26,3 +26,7 @@ advisory, and supports private patch development.
 The default policy for projects hosted on Ericsson's GitHub organization is to
 support security updates for the latest release. Some projects may have a
 different policy in place, as described in their dedicated SECURITY.MD file.
+
+Archived repositories are not supported and do not receive security updates
+anymore.
+
