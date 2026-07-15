@@ -1,6 +1,6 @@
 # Ericsson Open Source Software
 
-<img alt="Ericsson" align="right" src="logo.png" height=200>
+<img alt="Ericsson" align="right" src="logo.png" width="300">
 
 This GitHub organization hosts Open Source Software projects created or forked by Ericsson.
 
