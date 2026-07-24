@@ -24,9 +24,25 @@ advisory, and supports private patch development.
 ## Supported Versions
 
 The default policy for projects hosted on Ericsson's GitHub organization is to
-support security updates for the latest release. Some projects may have a
-different policy in place, as described in their dedicated SECURITY.MD file.
+support security updates for the latest release. This means security fixes will
+not be backported to older versions.
+
+You may of course still report vulnerabilities on older versions.
+
+Some projects may use a different policy, as described in their
+dedicated SECURITY.md file.
 
 Archived repositories are not supported and do not receive security updates
 anymore.
 
+## Scope
+
+This file documents the general Security Policy for Ericsson-managed
+repositories hosted on GitHub. It is the default for all projects which do not
+have a project-specific policy. Project-specific policies are documented in
+SECURITY.md files located at the root of a given repository. These policies have
+a repository-specific scope and override this general policy.
+
+You can find this general policy in the
+[.github](https://github.com/Ericsson/.github/blob/main/SECURITY.md) repository
+of this organization.
